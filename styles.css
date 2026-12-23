@@ -228,12 +228,13 @@ button:focus-visible { outline: 3px solid rgba(219,168,77,.65); outline-offset: 
   border: 2px solid #cfbd8d;
   border-radius: 50% 43% 48% 45%;
   background:
+    radial-gradient(ellipse at 50% 45%, rgba(255,255,255,.28), transparent 58%),
     radial-gradient(circle at 25% 20%, rgba(255,255,255,.7) 0 2px, transparent 3px),
     radial-gradient(circle at 75% 30%, rgba(104,97,61,.2) 0 2px, transparent 3px),
     linear-gradient(135deg, rgba(255,255,255,.22), transparent),
     #e9dda8;
-  background-size: 31px 31px, 43px 43px, auto, auto;
-  box-shadow: inset 0 0 45px rgba(111,91,49,.14), 20px 24px 0 rgba(201,184,139,.38);
+  background-size: auto, 31px 31px, 43px 43px, auto, auto;
+  box-shadow: inset 0 0 55px rgba(111,91,49,.2), 20px 24px 0 rgba(201,184,139,.38), 0 35px 70px rgba(77,67,44,.12);
   transform: rotate(2deg);
   overflow: hidden;
 }
@@ -245,7 +246,31 @@ button:focus-visible { outline: 3px solid rgba(219,168,77,.65); outline-offset: 
   height: 330px;
   border: 2px dashed rgba(91,97,67,.38);
   border-radius: 50%;
+  box-shadow: 0 0 0 18px rgba(255,255,255,.08), 0 0 0 40px rgba(105,93,57,.04);
 }
+
+.treasure-map::after {
+  content: "";
+  position: absolute;
+  inset: 18px;
+  border: 1px solid rgba(135,111,65,.2);
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+.map-art {
+  position: absolute;
+  inset: 25px;
+  width: calc(100% - 50px);
+  height: calc(100% - 50px);
+  z-index: 1;
+  filter: drop-shadow(0 5px 3px rgba(91,78,43,.12));
+}
+.map-mountain { fill: #b7ad7d; stroke: #8e895e; stroke-width: 3; opacity: .8; }
+.map-sandbar { fill: #f5e7b5; stroke: #c9b57d; stroke-width: 3; opacity: .9; }
+.map-river { fill: none; stroke: #88aaa0; stroke-width: 15; stroke-linecap: round; opacity: .8; }
+.map-trail { fill: none; stroke: #a76d49; stroke-width: 5; stroke-linecap: round; stroke-dasharray: 4 12; }
+.map-palm-svg { fill: none; stroke: #557658; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
 
 .compass {
   position: absolute;
@@ -263,16 +288,21 @@ button:focus-visible { outline: 3px solid rgba(219,168,77,.65); outline-offset: 
 }
 .compass span { position: absolute; top: -18px; font-size: 10px; color: #7d704f; }
 
-.map-route {
+.map-stamp {
   position: absolute;
-  width: 250px;
-  height: 310px;
-  border: 4px dashed rgba(105,93,57,.55);
-  border-left: 0;
-  border-bottom: 0;
+  left: 30px;
+  top: 28px;
+  z-index: 4;
+  padding: 8px 11px;
+  border: 2px solid rgba(161,87,59,.65);
   border-radius: 50%;
-  transform: rotate(-28deg);
-  z-index: 1;
+  color: rgba(161,87,59,.83);
+  font-size: 9px;
+  font-weight: 1000;
+  line-height: 1.05;
+  text-align: center;
+  letter-spacing: .12em;
+  transform: rotate(-15deg);
 }
 
 .map-stop {
@@ -336,16 +366,6 @@ button:focus-visible { outline: 3px solid rgba(219,168,77,.65); outline-offset: 
   font-size: 20px;
 }
 
-.palm {
-  position: absolute;
-  color: var(--jungle);
-  font-size: 80px;
-  opacity: .75;
-  z-index: 2;
-}
-.palm-one { left: 5px; bottom: 4px; }
-.palm-two { right: 5px; top: 70px; font-size: 54px; }
-
 .section-title {
   display: flex;
   align-items: end;
@@ -364,6 +384,70 @@ button:focus-visible { outline: 3px solid rgba(219,168,77,.65); outline-offset: 
 }
 
 .game-layout { max-width: 980px; margin: 0 auto; }
+
+.adventure-scene {
+  min-height: 104px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 16px 24px;
+  margin-bottom: 22px;
+  border: 1px solid rgba(255,255,255,.45);
+  border-radius: 22px;
+  color: #fff8df;
+  background:
+    radial-gradient(circle at 82% 25%, rgba(255,255,255,.18) 0 2px, transparent 3px),
+    radial-gradient(circle at 90% 72%, rgba(255,255,255,.14) 0 3px, transparent 4px),
+    linear-gradient(112deg, #274b3e, #52775b 55%, #9a985f);
+  background-size: 34px 34px, 47px 47px, auto;
+  box-shadow: 0 12px 28px rgba(47,76,58,.2), inset 0 0 0 5px rgba(255,255,255,.08);
+  position: relative;
+  overflow: hidden;
+}
+.adventure-scene::before,
+.adventure-scene::after {
+  content: "";
+  position: absolute;
+  width: 190px;
+  height: 190px;
+  right: 12%;
+  top: -105px;
+  border: 1px solid rgba(255,244,198,.24);
+  border-radius: 50%;
+}
+.adventure-scene::after { width: 260px; height: 260px; right: 8%; top: -140px; }
+.scene-1 { background-color: #51483d; background-image: radial-gradient(circle at 80% 30%, rgba(244,221,157,.26) 0 2px, transparent 3px), linear-gradient(115deg, #303a39, #6d6758 55%, #9b875d); }
+.scene-2 { background-image: radial-gradient(circle at 78% 28%, rgba(145,198,193,.35) 0 2px, transparent 3px), linear-gradient(115deg, #203b48, #416675 58%, #789287); }
+.scene-3 { background-image: radial-gradient(circle at 80% 24%, rgba(255,220,147,.3) 0 2px, transparent 3px), linear-gradient(115deg, #4a3e48, #755c67 58%, #ae8867); }
+.scene-4 { background-image: radial-gradient(circle at 82% 30%, rgba(255,232,169,.36) 0 2px, transparent 3px), linear-gradient(115deg, #5c432d, #a07942 60%, #d2ae60); }
+.scene-icon {
+  width: 66px;
+  height: 66px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255,245,206,.5);
+  border-radius: 19px;
+  background: rgba(255,255,255,.13);
+  font-size: 34px;
+  box-shadow: inset 0 0 16px rgba(255,255,255,.1);
+  position: relative;
+  z-index: 1;
+}
+.scene-copy { display: grid; gap: 3px; position: relative; z-index: 1; }
+.scene-copy strong { font-family: "Playfair Display", serif; font-size: 23px; }
+.scene-copy small { color: rgba(255,248,223,.78); font-size: 13px; }
+.scene-stamp {
+  margin-left: auto;
+  padding: 8px 12px;
+  border: 1px solid rgba(255,245,206,.48);
+  border-radius: 20px;
+  color: #fff1bd;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: .08em;
+  position: relative;
+  z-index: 1;
+}
 
 .game-header {
   display: grid;
@@ -587,6 +671,15 @@ button:focus-visible { outline: 3px solid rgba(219,168,77,.65); outline-offset: 
   position: relative;
   overflow: hidden;
 }
+.word-card::after {
+  content: "✦";
+  position: absolute;
+  right: 17px;
+  top: 44px;
+  color: rgba(177,130,54,.36);
+  font-size: 29px;
+  transform: rotate(13deg);
+}
 .word-card::before {
   content: "";
   position: absolute;
@@ -691,6 +784,11 @@ button:focus-visible { outline: 3px solid rgba(219,168,77,.65); outline-offset: 
   .brand-mark { width: 36px; height: 36px; }
   .hero h1 { font-size: 46px; }
   .hero-copy { font-size: 15px; }
+  .adventure-scene { min-height: 88px; padding: 12px; gap: 11px; }
+  .scene-icon { width: 52px; height: 52px; font-size: 27px; }
+  .scene-copy strong { font-size: 18px; }
+  .scene-copy small { font-size: 11px; }
+  .scene-stamp { padding: 6px 8px; font-size: 10px; }
   .progress-summary { grid-template-columns: 1fr; gap: 7px; }
   .mode-grid { grid-template-columns: 1fr; }
   .mode-card { min-height: 138px; display: grid; grid-template-columns: 58px 1fr; column-gap: 14px; align-items: center; }

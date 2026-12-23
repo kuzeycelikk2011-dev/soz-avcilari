@@ -3,7 +3,7 @@ const arts = [
   ["Teşhis", "İnsan dışındaki varlıklara insan özellikleri verilmesidir.", "Rüzgâr pencereye dokunuyor."],
   ["İntak", "Konuşma özelliği olmayan varlıkların konuşturulmasıdır.", "Dağ: “Artık dayanamadım!” dedi."],
   ["Hüsnütalil", "Bir olay veya durum için güzel, hayalî bir sebep göstermektir.", "Gül, sevgiliyi görünce açmış."],
-  ["Tecahül-i Arif", "Bilinen bir şeyi bilmezlikten gelip soru sorarak ifade etmektir.", "Bu koca ormanı kim diken?"],
+  ["Tecahül-i arif", "Bilinen bir şeyi bilmezlikten gelip soru sorarak ifade etmektir.", "Bu koca ormanı kim diken?"],
   ["Telmih", "Bir sözü, ünlü bir kişi, olay veya eserle ilişkilendirerek ima etmektir.", "Bu yol, bir daha Firdevsi’ye çıkıyor."],
   ["Tevriye", "Bir sözcüğün hem yakın hem uzak anlamda kullanılmasıdır.", "Elindeki ince kılıçla zekasını gösterdi."],
   ["Kinaye", "Asıl anlama dolaylı olarak ulaşılacak biçimde söz söylemektir.", "Elleri tutulan sofra ona kırılmış."],
@@ -11,104 +11,104 @@ const arts = [
   ["Mübalağa", "Bir düşünceyi abartarak kuvvetli biçimde ifade etmektir.", "Dağları yerinden oynattı."],
   ["İstiare", "Bir benzetmenin benzetilen veya benzeyen unsurunu çağrıştırarak kullanılmasıdır.", "Umudun parlayan bir meşalesi."],
   ["Tezat", "Anlamca birbirinin karşıtı sözcüklerin bir arada kullanılmasıdır.", "Gece geldi, gündüz geçti."],
-  ["Mecaz-ı Mürsel", "Bir sözcük benzetme olmadan akla yakın başka anlamda kullanılır.", "Bütün eli yara ile dolu."],
-  ["İrsal-i Mesel", "Deyim veya atasözüyle düşünceyi destekleyici biçimde anlatmaktır.", "Dost acı söyler."],
+  ["Mecaz-ı mürsel", "Bir sözcük benzetme olmadan akla yakın başka anlamda kullanılır.", "Bütün eli yara ile dolu."],
+  ["İrsal-i mesel", "Deyim veya atasözüyle düşünceyi destekleyici biçimde anlatmaktır.", "Dost acı söyler."],
   ["Tariz", "Gerçek düşünceyi gizli olarak ileten ince bir alaydır.", "Ne kadar da akıllıymış!"]
 ];
 
 const levels = [
   [
-    { q: "Koca bir çınar, yorgun yolcunun omzuna güvenle yaslanmıştı. “Yüzü ay gibi parlaktı.” cümlesinde yüzün parlaklığı nasıl anlatılmaktadır?", a: ["Teşbih", "Teşhis", "Tezat", "Kinaye"], c: 0, e: "Yüzün parlaklığı ay ile benzetildiği için teşbihtir." },
-    { q: "Karanlık ormanda rüzgâr pencereye usulca dokunup ağlamaya başladı. İnsan dışındaki rüzgâra insan davranışı verilmesinin sebebi hangisidir?", a: ["İntak", "Teşhis", "İstiare", "Tariz"], c: 1, e: "Rüzgâra ağlama davranışı verilmiş, bu da teşhistir." },
-    { q: "Eski haritada dağ, “Artık dayanamadım, kökümden devrilirim” diye seslendi. Konuşmayan varlığın konuşmasından yola çıkılırsa hangisi aranır?", a: ["Teşbih", "Telmih", "İntak", "Tenasüp"], c: 2, e: "Konuşmayan bir varlık konuştuğu için intaktır." },
-    { q: "Sihirli bahçede gülün açma sebebi olarak sevgiliyi gördüğü söyleniyor. Gerçek sebep yerine hayalî ve güzel bir sebep seçildiğinde hangi sanat doğar?", a: ["Hüsnütalil", "Mübalağa", "Tevriye", "Mecaz-ı mürsel"], c: 0, e: "Olay için güzel, hayalî bir sebep söylendiği için hüsnütalildir." }
+    { q: "“Yüzü ay gibi parlaktı.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["Teşbih", "Teşhis", "Tezat", "Kinaye"], c: 0, e: "Yüz, parlaklık yönüyle aya benzetildiği için teşbih yapılmıştır." },
+    { q: "“Rüzgâr bütün gece pencereme ağladı.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["İntak", "Teşhis", "İstiare", "Tariz"], c: 1, e: "Rüzgâra insana özgü ağlama davranışı verildiği için teşhistir." },
+    { q: "“Dağ, ‘Artık dayanamadım!’ diye seslendi.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["Teşbih", "Telmih", "İntak", "Tenasüp"], c: 2, e: "Konuşma özelliği olmayan dağ konuşturulduğu için intaktır." },
+    { q: "“Gül, sevgilisini görünce sevincinden açtı.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["Hüsnütalil", "Mübalağa", "Tevriye", "Mecaz-ı mürsel"], c: 0, e: "Gülün açmasına gerçek dışı, güzel bir sebep gösterildiği için hüsnütalildir." }
   ],
   [
-    { q: "Haritanın eski yazısını inceleyen seyyah: “Bu büyük kâğıt neden siyahtır?” diye soruyor. Gerçekte bilinen bir durumu bilmezlikten sorarak anlatılması hangi sanattır?", a: ["Tecahül-i arif", "Telmih", "Tariz", "İstiare"], c: 0, e: "Bilinen şey bilmezlikten sorularla anlatıldığı için tecahül-i ariftir." },
-    { q: "Bir kahramanın yaşadığı ateşli günlerle ilgili “Ateşten gömlek giydi” deniyorsa ünlü olay ve kişilerin çağrışımı hangi sanatla kurulmuştur?", a: ["Telmih", "Kinaye", "Tenasüp", "Tevriye"], c: 0, e: "İsmail/ateshten gömlek çağrışımı yaptığı için telmihtir." },
-    { q: "“Bu ince kılıç ne yapar?” sorusunda kılıç hem savaş silahı hem zekâ anlamına gelebilir. İki anlamı da eşzamanlı taşıyan söz hangi sanatın izidir?", a: ["Tevriye", "Tezat", "İrsal-i mesel", "Mübalağa"], c: 0, e: "Bir sözcük hem yakın hem uzak anlamda kullanılınca tevriye olur." },
-    { q: "Bir tüccarın masasındaki sofradan “ellerin kırıldığı” söylenerek zenginliğinin bittiği anlatılıyor. Asıl anlam gizlenip dolaylı anlatıldığında ne oluşur?", a: ["Kinaye", "Teşhis", "Tariz", "Teşbih"], c: 0, e: "Zenginliğin bitmesi dolaylı anlatıldığı için kinayedir." }
+    { q: "“Cevabın üç olduğunu bildiği hâlde, ‘İkiyle bir kaç eder?’ diye sordu.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["Tecahül-i arif", "Telmih", "Tariz", "İstiare"], c: 0, e: "Cevap bilindiği hâlde bilmezlikten sorulduğu için tecahül-i ariftir." },
+    { q: "“Bu çölde Mecnun'un izlerini gördü.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["Telmih", "Kinaye", "Tenasüp", "Tevriye"], c: 0, e: "Mecnun anlatısına gönderme yapıldığı için telmihtir." },
+    { q: "“Kıyıya oturmuş, ince kılıcını biledi.” cümlesinde “ince” sözcüğünün hem keskin hem zekice anlamı düşündürülecek biçimde kullanılmıştır. Bu cümlede hangi söz sanatı kullanılmıştır?", a: ["Tevriye", "Tezat", "İrsal-i mesel", "Mübalağa"], c: 0, e: "“İnce” sözcüğünün yakın ve uzak anlamları birlikte düşündürüldüğü için tevriyedir." },
+    { q: "“Onun eli açık, gönlü de zengindi.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["Kinaye", "Teşhis", "Tariz", "Teşbih"], c: 0, e: "“Eli açık” sözü cömertlik anlamını dolaylı biçimde verdiği için kinayedir." }
   ],
   [
-    { q: "Eski kitaplığın rafında kalem, kâğıt, mürekkep ve harfler birlikte sıralanmıştır. Birbirini çağrıştıran unsurların bir arada bulunması hangi sanattır?", a: ["Tenasüp", "Tezat", "İstiare", "Tariz"], c: 0, e: "Birbiriyle ilişkili kavramlar birlikte verildiği için tenasüptür." },
-    { q: "Dağların yerinden oynaması, kahramanın söylediği sözün olağanüstü etkisini anlatmak için kullanılmıştır. Gerçeği aşan abartıya ne denir?", a: ["Mübalağa", "Teşbih", "Telmih", "İntak"], c: 0, e: "Anlatımı kuvvetlendirmek için olağanüstü abartma yapılmıştır." },
-    { q: "Haritada deniz bir çanağa dönüşmüş: “Deniz bir çanağa döndü.” cümlesindeki çanak sözü denizi çağrıştırmak için kullanılmıştır. Bu nasıl adlandırılır?", a: ["İstiare", "Mecaz-ı mürsel", "Kinaye", "Hüsnütalil"], c: 0, e: "Deniz, çanakla benzetilerek doğrudan mecazî olarak kullanıldığı için istiare." },
-    { q: "Gece çökerken gündüzün gitmesi, maceranın karanlık geçişini tamamlıyor: “Gece geldi, gündüz geçti.” Bu karşıtlığın amacı nedir?", a: ["Tezat", "Teşhis", "Tenasüp", "Tariz"], c: 0, e: "Anlamca karşıt gece ve gündüz sözcükleri birlikte kullanıldığı için tezattır." }
+    { q: "“Kalem, kâğıt ve mürekkep masanın üzerinde duruyordu.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["Tenasüp", "Tezat", "İstiare", "Tariz"], c: 0, e: "Birbiriyle ilişkili kavramlar birlikte kullanıldığı için tenasüptür." },
+    { q: "“Bir haykırışıyla dağları yerinden oynattı.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["Mübalağa", "Teşbih", "Telmih", "İntak"], c: 0, e: "Haykırışın etkisi gerçeği aşacak biçimde büyütüldüğü için mübalağadır." },
+    { q: "“Deniz, kıyıda uzanan mavi bir çanaktı.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["İstiare", "Mecaz-ı mürsel", "Kinaye", "Hüsnütalil"], c: 0, e: "Deniz, çanağa benzetilerek benzetmenin bir unsuru söylenmeden kullanıldığı için istiaredir." },
+    { q: "“Gece çekildi, gündüz yeniden doğdu.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["Tezat", "Teşhis", "Tenasüp", "Tariz"], c: 0, e: "Karşıt anlamlı gece ve gündüz sözcükleri birlikte kullanıldığı için tezattır." }
   ],
   [
-    { q: "“Gözü toprağa değmek” ifadesi birinin ölmesi anlamında kullanılırken sözcüğün gerçek anlama tam olarak denk gelmemesi hangi mecaz türünü işaret eder?", a: ["Mecaz-ı mürsel", "Tevriye", "İntak", "Mübalağa"], c: 0, e: "Benzerlik kurulmadan sözün akla yakın başka anlamda kullanılması mecaz-ı mürseldir." },
-    { q: "Bilge yolcu, tartışma esnasında düşüncesini güçlendirmek için “Dost acı söyler” atasözünü kullanıyor. Deyim veya atasözüyle düşünceyi destekleme hangi sanatın işidir?", a: ["İrsal-i mesel", "Telmih", "Tariz", "Kinaye"], c: 0, e: "Atasözü düşünceyi desteklediği için irsal-i meseldir." },
-    { q: "Gerçekten yetersiz olan birinin karşısında söylenen “Ne kadar da akıllıymış!” sözünde amaç övmek değil, ince biçimde eleştirmektir. Bu neyi hatırlatır?", a: ["Tariz", "Teşbih", "Hüsnütalil", "Tenasüp"], c: 0, e: "Gerçek düşünce gizli bir alayla aktarıldığı için tarizdir." },
-    { q: "Tarihî hazinede elindeki kalem ve ağzındaki söz yan yana gelerek bilginin yollarını tamamlıyor. Birbiriyle ilişkili unsurların birlikte anlatılması nedir?", a: ["Tenasüp", "Tezat", "Mecaz-ı mürsel", "Telmih"], c: 0, e: "İlişkili unsurlar bir arada kullanıldığı için tenasüptür." }
+    { q: "“Bütün köy, meydandaki konuşmayı dinlemeye geldi.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["Mecaz-ı mürsel", "Tevriye", "İntak", "Mübalağa"], c: 0, e: "“Köy” sözcüğü köy halkı anlamında kullanılmış, benzetme yapılmadığı için mecaz-ı mürsel oluşmuştur." },
+    { q: "“Dost acı söyler; doğru söz insanı uyandırır.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["İrsal-i mesel", "Telmih", "Tariz", "Kinaye"], c: 0, e: "Düşünceyi desteklemek için atasözü kullanıldığı için irsal-i meseldir." },
+    { q: "“Ne kadar da düzenlisin; odanda adım atacak yer yok!” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["Tariz", "Teşbih", "Hüsnütalil", "Tenasüp"], c: 0, e: "Övgü gibi görünen sözle gizli bir eleştiri yapıldığı için tarizdir." },
+    { q: "“Kalem, kâğıt, mürekkep ve defter masada duruyordu.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["Tenasüp", "Tezat", "Mecaz-ı mürsel", "Telmih"], c: 0, e: "Yazı araçları bir arada anıldığı için tenasüptür." }
   ],
   [
-    { q: "Savaşta uzun süre yardım eden birine “Bana uzun süreli bir el uzattın” deniyor. El sözcüğü, benzetme kullanmadan yardım anlamında kullanılmışsa hangi sanat vardır?", a: ["Mecaz-ı mürsel", "İstiare", "Teşbih", "Tariz"], c: 0, e: "El sözcüğü benzetme olmadan yardım anlamında mecazî kullanılmıştır." },
-    { q: "Yolculuktan yorulan biri “Ayaklarımı kesti” dediğinde anlatmak istediği yorulma, gerçek olmayan dolaylı bir anlamdır. Bu dolaylı ifade hangisidir?", a: ["Kinaye", "İntak", "Hüsnütalil", "Teşhis"], c: 0, e: "Yorulma asıl anlamdan dolaylı anlatıldığı için kinayedir." },
-    { q: "Uzun süredir beklenen hazine görünmediğinde seyyah “Bir kez olsun şunu görebilsem!” diye soruyor. Gerçekte bildiği bir durumu bilmezlikten sorması hangi sanatın göstergesidir?", a: ["Teşhis", "Mübalağa", "Tecahül-i arif", "Telmih"], c: 2, e: "Bilinen durum bilmezlikten sorularak anlatılırsa tecahül-i arif olur." },
-    { q: "Karanlık tünelde umut, parlayan bir meşale gibi tarif ediliyor. Umut kavramını benzetmeden dolaylı olarak meşaleye dönüştüren sanat hangisidir?", a: ["İstiare", "İrsal-i mesel", "Tevriye", "Tariz"], c: 0, e: "Umut bir meşaleye dönüşerek mecazî kullanılmıştır; bu istiare." }
+    { q: "“Bütün salon, sahnedeki oyuncuyu ayakta alkışladı.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["Mecaz-ı mürsel", "İstiare", "Teşbih", "Tariz"], c: 0, e: "“Salon” sözcüğü salondaki insanlar anlamında kullanıldığı için mecaz-ı mürseldir." },
+    { q: "“Eli uzun olduğu için kimse ona güvenmiyor.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["Kinaye", "İntak", "Hüsnütalil", "Teşhis"], c: 0, e: "“Eli uzun” sözü hem gerçek anlamı hem hırsızlık anlamını düşündürerek kinaye oluşturur." },
+    { q: "“Güneşin doğduğunu bildiği hâlde, ‘Güneş bugün neden doğmadı?’ diye sordu.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["Tecahül-i arif", "Mübalağa", "Teşhis", "Telmih"], c: 0, e: "Güneşin doğduğu bilindiği hâlde bilmezlikten sorulduğu için tecahül-i ariftir." },
+    { q: "“Umut, karanlık gecede yol gösteren bir meşaledir.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["İstiare", "İrsal-i mesel", "Tevriye", "Tariz"], c: 0, e: "Umut meşaleye benzetilip benzetmenin bir unsuru söylenmediği için istiaredir." }
   ]
 ];
 
 const cardQuestions = [
   [
-    { q: "Yolların sonu deniz gibi genişleştiğinde “deniz yollar” denirse benzetmenin gizli unsuru hangisidir?", a: ["Deniz yolcuları", "Yolların denize benzetilmesi", "Denizin konuşması", "Karşıtlık"], c: 1, e: "Yol, denizin genişliği bakımından benzetilmiştir." },
-    { q: "“Bakışları ok gibi sivrildi” ifadesinde bakışın sivrilmesi hangi sanatın temel örneğidir?", a: ["Teşbih", "Tariz", "Kinaye", "Telmih"], c: 0, e: "Bakış, sivrilik yönüyle okla benzetilmiştir." }
+    { q: "“Yollar, uçsuz bir deniz gibi uzanıyordu.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["Teşbih", "Tariz", "Kinaye", "Telmih"], c: 0, e: "Yollar, uzunluk yönüyle denize benzetilmiştir." },
+    { q: "“Bakışları ok gibi sivriydi.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["Teşbih", "Tariz", "Kinaye", "Telmih"], c: 0, e: "Bakışlar sivrilik yönüyle oka benzetilmiştir." }
   ],
   [
-    { q: "Gece, yıldızlara “Merhaba” dediğinde insan dışı varlığa konuşma özelliği kazandırılmıştır. Bu anlatıma ne denir?", a: ["İntak", "Teşhis", "Teşbih", "Mübalağa"], c: 1, e: "İnsan dışındaki geceye insan davranışı verilmiştir." },
-    { q: "“Saatler ayaklarıyla ilerliyor” denirse verilen insan niteliği hangisidir?", a: ["Uyumak", "Koşmak", "Ayaklarla yürümek", "Konuşmak"], c: 2, e: "Saatlere insan yürüyüşü verilmiştir." }
+    { q: "“Rüzgâr kapıyı öfkeyle çaldı.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["İntak", "Teşhis", "Teşbih", "Mübalağa"], c: 1, e: "Rüzgâra insana özgü öfkelenme davranışı verildiği için teşhistir." },
+    { q: "“Saatler, yorgun düşüp duvarda uyuyakaldı.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["Teşhis", "Teşbih", "İntak", "Mübalağa"], c: 0, e: "Saatlere insana özgü yorulma ve uyuma özellikleri verildiği için teşhistir." }
   ],
   [
-    { q: "Taş bir yolcuya: “Bu ağırlığı taşıyamam” diyorsa konuşma olmayan bir varlık konuşuyor demektir. Bu hangisidir?", a: ["İntak", "Teşhis", "Teşbih", "Tezat"], c: 0, e: "Konuşma özelliği olmayan taş konuşturulmuştur." },
-    { q: "Ağacın “rüzgâra el salladım” demesi hangi sanata örnek olur?", a: ["İntak", "İstiare", "Tevriye", "Telmih"], c: 0, e: "Ağaç konuşturulduğu için intaktır." }
+    { q: "“Taş, ‘Bu ağırlığı artık taşıyamam!’ diye yakındı.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["İntak", "Teşhis", "Teşbih", "Tezat"], c: 0, e: "Konuşma özelliği olmayan taş konuşturulduğu için intaktır." },
+    { q: "“Ağaç, ‘Rüzgâra el salladım.’ diye fısıldadı.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["İntak", "İstiare", "Tevriye", "Telmih"], c: 0, e: "Ağaç konuşturulduğu için intak yapılmıştır." }
   ],
   [
-    { q: "Gülün açmasının sebebi “rüzgârın fısıldaması” olarak gösterilirse gerçek olmayan güzel sebep hangisidir?", a: ["Hüsnütalil", "Mecaz", "Tevriye", "Tariz"], c: 0, e: "Gerçek sebep yerine hayalî ve güzel sebep verilmiştir." },
-    { q: "Pusulanın şaşmasının nedeni olarak “hazineye hayran olması” söylenirse bu hangi sanattır?", a: ["Teşhis", "Hüsnütalil", "Kinaye", "Tenasüp"], c: 1, e: "Pusulanın şaşmasına hayalî bir sebep gösterilmiştir." }
+    { q: "“Gül, sevgilisinin türküsünü duyunca utancından kızardı.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["Hüsnütalil", "Mecaz-ı mürsel", "Tevriye", "Tariz"], c: 0, e: "Gülün kızarmasına gerçek dışı, güzel bir sebep gösterildiği için hüsnütalildir." },
+    { q: "“Pusula, hazineyi görünce heyecandan şaşırdı.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["Hüsnütalil", "Teşhis", "Kinaye", "Tenasüp"], c: 0, e: "Pusulanın şaşmasına hayalî ve güzel bir sebep gösterildiği için hüsnütalildir." }
   ],
   [
-    { q: "Hazine avcısı, aslında bildiği pusulanın yönünü “Sence kuzey neredeydi?” diye sorarak kontrol eder. Bu söylem hangi sanatı gösterir?", a: ["Tecahül-i arif", "İntak", "Tariz", "İrsal-i mesel"], c: 0, e: "Bilinen şey bilmezlikten sorulduğu için tecahül-i ariftir." },
-    { q: "Bir şiiri çok iyi bilen şair “Bu dizeler kimindi acaba?” diye sorarsa ne yapmış olur?", a: ["Bilgiyi saklamak", "Tecahül-i arif", "Teşhis", "Tenasüp"], c: 1, e: "Bilinen kişi veya eser bilmezlikten sorulmuştur." }
+    { q: "“Cevabın üç olduğunu bildiği hâlde, ‘İkiyle bir kaç eder?’ diye sordu.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["Tecahül-i arif", "İntak", "Tariz", "İrsal-i mesel"], c: 0, e: "Cevap bilindiği hâlde bilmezlikten sorulduğu için tecahül-i ariftir." },
+    { q: "Şairin kim olduğunu bilen anlatıcı “Bu güzel şiirin şairi kimdi, bilen var mı?” diye soruyor. Bu sözde hangi söz sanatı kullanılmıştır?", a: ["Tecahül-i arif", "Teşhis", "Tenasüp", "Teşbih"], c: 0, e: "Anlatıcı bildiği hâlde bilmezlikten sorarak tecahül-i arif yapmıştır." }
   ],
   [
-    { q: "“Elif’in yolunda Leyla’yı aramak” gibi ünlü bir hikâyeye gönderme yapılırsa hangi sanat vardır?", a: ["Telmih", "Tevriye", "Tariz", "Mübalağa"], c: 0, e: "Ünlü kişi veya olayla ilişki kurulduğu için telmih yapılmıştır." },
-    { q: "Bir metinde “Kaf dağındaki kuş” deyimiyle Simurg çağrışımı kuruluyorsa hangi sanat söz konusudur?", a: ["Telmih", "Kinaye", "İntak", "Tezat"], c: 0, e: "Ünlü eser veya kişiye ima edildiği için telmihtir." }
+    { q: "“Bu çölde Mecnun'un izlerini gördü.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["Telmih", "Tevriye", "Tariz", "Mübalağa"], c: 0, e: "Mecnun anlatısına gönderme yapıldığı için telmihtir." },
+    { q: "“Kafdağı'nın ardındaki Simurg'u aradı.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["Telmih", "Kinaye", "İntak", "Tezat"], c: 0, e: "Simurg ve Kafdağı anlatısına gönderme yapıldığı için telmihtir." }
   ],
   [
-    { q: "“Kılıç incelik ister” dizesinde kılıç hem silah hem keskin zekâ anlamına gelebiliyorsa hangi sanat kullanılmıştır?", a: ["Tevriye", "İstiare", "Telmih", "Mecaz"], c: 0, e: "Sözcüğün iki anlamı da mümkün olduğundan tevriyedir." },
-    { q: "Bir sözcük hem gerçek hem mecazî anlam taşıyacak biçimde kullanılıyorsa adlandırma nedir?", a: ["Tevriye", "Kinaye", "Teşbih", "Tariz"], c: 0, e: "Yakın ve uzak iki anlamı birden taşıyan söz tevriyedir." }
+    { q: "“Yaz geldi; artık şu mektubu da yaz.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["Tevriye", "İstiare", "Telmih", "Mecaz-ı mürsel"], c: 0, e: "İlk “yaz” mevsimi, ikincisi yazma eylemini düşündürdüğü için tevriye vardır." },
+    { q: "“Bâkî kalan bu kubbede hoş bir sada imiş.” dizesinde “bâkî” sözcüğü hem şairin adını hem kalıcılığı düşündürmektedir. Hangi söz sanatı kullanılmıştır?", a: ["Tevriye", "Kinaye", "Teşbih", "Tariz"], c: 0, e: "“Bâkî” sözcüğünün hem özel ad hem kalıcı anlamı düşündürülerek tevriye yapılmıştır." }
   ],
   [
-    { q: "Birinin “Sofra ayağını çekti” sözüyle bütün varlığını kaybettiği anlatılıyorsa asıl anlama nasıl ulaşılır?", a: ["Dolaylı kinaye", "Benzetme", "Konuşturma", "Abartma"], c: 0, e: "Varlığını kaybetmek dolaylı söylenerek kinaye yapılmıştır." },
-    { q: "“Evin kapısına el sürülmemesi” ifadesi misafir gelmediğini dolaylı anlatıyorsa bu nedir?", a: ["Kinaye", "Teşhis", "Tevriye", "İstiare"], c: 0, e: "Asıl anlam dolaylı anlatıldığı için kinaye vardır." }
+    { q: "“Onun eli açık, gönlü de zengindi.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["Kinaye", "Benzetme", "Konuşturma", "Abartma"], c: 0, e: "“Eli açık” sözü cömertlik anlamını dolaylı biçimde verdiği için kinayedir." },
+    { q: "“Bu evde her zaman kapımız açıktır.” cümlesinde misafirperverlik anlatılmaktadır. Hangi söz sanatı kullanılmıştır?", a: ["Kinaye", "Teşhis", "Tevriye", "İstiare"], c: 0, e: "Kapının açık olması hem gerçek hem misafirperverlik anlamını düşündürdüğü için kinayedir." }
   ],
   [
-    { q: "Cümlede “gezegen, yıldız, ay, gece” gibi birbiriyle uyumlu kavramlar kullanılırsa hangi sanat öne çıkar?", a: ["Tenasüp", "Tezat", "Tariz", "Teşbih"], c: 0, e: "Birbiriyle ilişkili unsurlar birlikte kullanıldığı için tenasüptür." },
-    { q: "“Kılıç, topuz, zırh ve savaşçı” birlikte anılırsa nasıl bir uyum vardır?", a: ["Tenasüp", "Teşhis", "Telmih", "Hüsnütalil"], c: 0, e: "Savaşa ait unsurlar bir arada olduğundan tenasüp vardır." }
+    { q: "“Gökyüzünde ay, yıldızlar ve gezegenler parlıyordu.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["Tenasüp", "Tezat", "Tariz", "Teşbih"], c: 0, e: "Birbiriyle ilişkili gök cisimleri birlikte anıldığı için tenasüptür." },
+    { q: "“Kılıcını kuşandı, zırhını giydi ve kalkanını aldı.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["Tenasüp", "Teşhis", "Telmih", "Hüsnütalil"], c: 0, e: "Savaşla ilgili kavramlar bir arada kullanıldığı için tenasüptür." }
   ],
   [
-    { q: "Bir kahraman bir nefeste ormanın en uzak noktasına ulaşıyormuş gibi anlatılırsa hangi sanat vardır?", a: ["Mübalağa", "Teşhis", "İntak", "Tevriye"], c: 0, e: "Anlatım olağanüstü büyütüldüğü için mübalağa." },
-    { q: "“Gözyaşlarıyla ırmaklar oldu” denmesi etkileyici abartıdır. Bu hangi sanattır?", a: ["Mübalağa", "Mecaz-ı mürsel", "Kinaye", "Tezat"], c: 0, e: "Gözyaşı normal sınırları aşarak abartılmıştır." }
+    { q: "“Bir adımda dünyanın öbür ucuna vardı.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["Mübalağa", "Teşhis", "İntak", "Tevriye"], c: 0, e: "Bir adımda dünyanın öbür ucuna varmak gerçek dışı biçimde abartıldığı için mübalağadır." },
+    { q: "“Gözyaşları sel oldu, bütün şehri kapladı.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["Mübalağa", "Mecaz-ı mürsel", "Kinaye", "Tezat"], c: 0, e: "Gözyaşının sel olup şehri kaplaması abartıldığı için mübalağadır." }
   ],
   [
-    { q: "“Bilim ışığın elinde bir meşale” denirken bilim hangi temel benzetmeyle mecazî anlatılır?", a: ["Işıkla istiare", "Geceyle teşhis", "Toprakla kinaye", "Sözle tevriye"], c: 0, e: "Bilim meşaleye benzetilerek mecazî ifade edilmiştir." },
-    { q: "Umudu “denizde yelken” diye tarif etmek hangi sanatın örneğidir?", a: ["İstiare", "Mecaz-ı mürsel", "Teşhis", "Tezat"], c: 0, e: "Umut bir yelkenle çağrıştırılarak istiare yapılmıştır." }
+    { q: "“Bilim, karanlıkta yolumuzu aydınlatan bir meşaledir.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["İstiare", "Teşhis", "Kinaye", "Tevriye"], c: 0, e: "Bilim meşaleye benzetilmiş, benzetmenin bir unsuru söylenmediği için istiare yapılmıştır." },
+    { q: "“Umut, fırtınalı denizde yol alan bir yelkendir.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["İstiare", "Mecaz-ı mürsel", "Teşhis", "Tezat"], c: 0, e: "Umut yelkene benzetilerek istiare yapılmıştır." }
   ],
   [
-    { q: "Bir cümlede hem “hayat” hem “ölüm” sözcükleri kullanılırsa karşıtlık hangi sanatın göstergesi olur?", a: ["Tezat", "Tenasüp", "Teşbih", "Tariz"], c: 0, e: "Anlam bakımından karşıt sözcüklerin birleşmesi tezattır." },
-    { q: "“Gülü istenirken diken atılır” ifadesindeki gül ve diken karşıtlığı nedir?", a: ["Tezat", "İntak", "İstiare", "Kinaye"], c: 0, e: "Güzel ve acı unsurlar karşıt biçimde verilmiştir." }
+    { q: "“Bir yanım yaşama sevinci, bir yanım ölüm korkusuydu.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["Tezat", "Tenasüp", "Teşbih", "Tariz"], c: 0, e: "Karşıt anlamlı yaşama ve ölüm kavramları birlikte kullanıldığı için tezattır." },
+    { q: "“Gündüz güler yüzünü gösterdi, gece kara örtüsünü serdi.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["Tezat", "İntak", "İstiare", "Kinaye"], c: 0, e: "Gündüz ve gece karşıtlığı birlikte verildiği için tezattır." }
   ],
   [
-    { q: "“Yasla dolu bir el” ifadesinde el sözcüğü acıların ortası anlamına geliyorsa benzetme yoksa bu nedir?", a: ["Mecaz-ı mürsel", "İstiare", "Teşhis", "Tevriye"], c: 0, e: "Akla yakın yeni anlam benzetme olmadan mecaz-ı mürseldir." },
-    { q: "“Başla geçen yol” denerek yolculuk sözcükle dolaylı anlatılırsa hangi mecaz türüyle karşılaşırız?", a: ["Mecaz-ı mürsel", "Teşbih", "Teşhis", "Tenasüp"], c: 0, e: "Sözcük benzetme kurulmadan yakın anlamda kullanılmıştır." }
+    { q: "“Bütün sınıf, gezi için erkenden okul bahçesinde toplandı.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["Mecaz-ı mürsel", "İstiare", "Teşhis", "Tevriye"], c: 0, e: "“Sınıf” sözcüğü sınıftaki öğrenciler anlamında kullanıldığı için mecaz-ı mürseldir." },
+    { q: "“Ankara, yeni kararını bu sabah açıkladı.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["Mecaz-ı mürsel", "Teşbih", "Teşhis", "Tenasüp"], c: 0, e: "“Ankara” sözcüğü devlet yönetimi anlamında kullanıldığı için mecaz-ı mürseldir." }
   ],
   [
-    { q: "Birinci yargıyı güçlendirmek için “Mum dibine ışık vermez” atasözü kullanılırsa hangi sanat oluşur?", a: ["İrsal-i mesel", "Telmih", "Tariz", "Kinaye"], c: 0, e: "Düşünce atasözüyle desteklenmiştir." },
-    { q: "Bir açıklamayı “Bugünün işini yarına bırakma” deyimiyle tamamlamak neyi sağlar?", a: ["İrsal-i mesel", "Mübalağa", "Tevriye", "Teşhis"], c: 0, e: "Deyim kullanılarak düşünce desteklenmiştir." }
+    { q: "“Mum dibine ışık vermez; insan da en yakınına bazen fayda sağlayamaz.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["İrsal-i mesel", "Telmih", "Tariz", "Kinaye"], c: 0, e: "Düşünce bir atasözüyle desteklendiği için irsal-i meseldir." },
+    { q: "“Dost acı söyler; bu yüzden eleştirisini dikkatle dinlemelisin.” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["İrsal-i mesel", "Mübalağa", "Tevriye", "Teşhis"], c: 0, e: "Düşünceyi desteklemek için atasözü kullanıldığı için irsal-i meseldir." }
   ],
   [
-    { q: "Gerçekten tembel olan birine “Ne kadar çalışkanmış” denmesi gizli alay mı, açık övgü mü oluşturur?", a: ["Tariz", "Teşbih", "Tenasüp", "Hüsnütalil"], c: 0, e: "Karşıt anlamla gizli alay yapıldığı için tarizdir." },
-    { q: "Aptalca bir söz söylenip “Ne kadar akıllıca!” denmesi hangi anlatım sanatına örnek olur?", a: ["Tariz", "İntak", "Mecaz", "Tezat"], c: 0, e: "Gerçek düşünce gizli bir alayla aktarılmıştır." }
+    { q: "“Ne kadar da çalışkansın; bugün yine bütün gün uyudun!” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["Tariz", "Teşbih", "Tenasüp", "Hüsnütalil"], c: 0, e: "Övgü gibi görünen sözle gizli bir eleştiri yapıldığı için tarizdir." },
+    { q: "“Harika bir zamanlama; tam da tren hareket ettikten sonra geldin!” cümlesinde hangi söz sanatı kullanılmıştır?", a: ["Tariz", "İntak", "Mecaz-ı mürsel", "Tezat"], c: 0, e: "Övgü görünümündeki sözle karşısındakine ince bir eleştiri yöneltildiği için tarizdir." }
   ]
 ];
 
@@ -118,7 +118,7 @@ let state = {
   question: 0,
   score: 0,
   lives: 3,
-  joker: 1,
+  joker: 2,
   answered: false,
   mode: "single",
   turn: 0,
@@ -183,15 +183,20 @@ function renderHome() {
       </div>
       <div class="treasure-map" aria-hidden="true">
         <div class="compass">✦<span>N</span></div>
-        <div class="map-route"></div>
+        <div class="map-stamp">KAYIP<br>ADA</div>
+        <svg class="map-art" viewBox="0 0 420 420">
+          <path class="map-mountain" d="M25 168 86 82l42 48 53-75 62 91 47-52 90 91-1 116H25Z"/>
+          <path class="map-sandbar" d="M32 281c53-45 100-23 141-49s88-52 137-28 69 37 84 80c-42 31-87 55-147 47-67-9-124 18-215-5Z"/>
+          <path class="map-river" d="M83 115c42 32 11 67 54 94s74 9 77 54 35 55 74 75"/>
+          <path class="map-trail" d="M55 278c46-39 72-37 117-43s82-44 105-73 52-45 80-31"/>
+          <g class="map-palm-svg"><path d="M333 332v-55m0 9c-21-26-26-5-26-5m26 5c20-27 26-7 26-7m-26 7c-5-30 12-29 12-29m-12 29c-27-15-33 3-33 3"/><path d="M325 278c-22-20-35-9-35-9m43 2c10-25 29-19 29-19"/></g>
+        </svg>
         <div class="map-stop stop-one">1</div>
         <div class="map-stop stop-two">2</div>
         <div class="map-stop stop-three">3</div>
         <div class="map-stop stop-four">4</div>
         <div class="map-stop stop-five">✦</div>
         <div class="chest"><div class="chest-lid"></div><div class="chest-lock">◆</div></div>
-        <div class="palm palm-one">♧</div>
-        <div class="palm palm-two">♧</div>
       </div>
     </section>`;
 
@@ -212,14 +217,14 @@ function startGame(mode) {
   state.score = 0;
   state.playerScores = [0, 0];
   state.turn = 0;
-  state.joker = 1;
+  state.joker = 2;
 
   openModal(`
     <div class="eyebrow">${mode === "single" ? "Tek maceracı" : "İki maceracı"}</div>
     <h2>Harita açılıyor</h2>
     <p>Beş bölgeyi geç, her doğru cevapla hazineye yaklaş.</p>
     <div class="modal-rule"><span>1</span><div><strong>5 gizli bölge</strong><small>Her bölgede dört kapsamlı soru vardır.</small></div></div>
-    <div class="modal-rule"><span>✂</span><div><strong>Bir şık silme hakkı</strong><small>Her bölgede yalnızca bir kez kullanılabilir.</small></div></div>
+    <div class="modal-rule"><span>✂</span><div><strong>İki joker hakkı</strong><small>Tüm macera boyunca toplam iki kez kullanabilirsin.</small></div></div>
     <div class="modal-rule"><span>◆</span><div><strong>Hazine anahtarı</strong><small>Doğru cevaplar 20 puan kazandırır.</small></div></div>
     <button class="primary-button" id="startGame" style="width:100%;margin-top:18px">Macera Başlasın</button>
   `);
@@ -233,6 +238,13 @@ function renderQuestion() {
   const question = levels[state.level][state.question];
   const playerName = state.mode === "two" ? `Maceracı ${state.turn + 1}` : "Tek Maceracı";
   const progress = ((state.question + 1) / 4) * 100;
+  const scenes = [
+    ["🌿", "Fısıltılı Orman", "Eski patikada ilk izleri takip et."],
+    ["🪨", "Gizli Mağara", "Taş duvarlardaki işaretleri çöz."],
+    ["🌉", "Gölge Köprü", "Uçurumun üzerindeki geçidi aş."],
+    ["🏛️", "Eski Tapınak", "Tapınağın kapısını açacak ipuçlarını bul."],
+    ["💎", "Altın Sandık", "Son bilmeceleri çöz ve hazineye ulaş."]
+  ][state.level];
 
   app.innerHTML = `
     <section class="game-layout">
@@ -240,13 +252,18 @@ function renderQuestion() {
         <div><div class="eyebrow">Bölge ${state.level + 1}</div><h2>${["Orman İzi","Gizli Mağara","Gölge Köprü","Eski Tapınak","Altın Sandık"][state.level]}</h2></div>
         <button class="back-button" id="gameHome">← Harita</button>
       </div>
+      <div class="adventure-scene scene-${state.level}">
+        <span class="scene-icon">${scenes[0]}</span>
+        <span class="scene-copy"><strong>${scenes[1]}</strong><small>${scenes[2]}</small></span>
+        <span class="scene-stamp">${state.level + 1} / 5</span>
+      </div>
       <div class="game-header">
         <div class="level-badge"><div><strong>${state.question + 1}</strong>/4</div></div>
         <div>
           <div class="progress-label"><span>${playerName}</span><strong>${state.mode === "two" ? `${state.playerScores[state.turn]} puan` : `${state.score} puan`}</strong></div>
           <div class="progress-track"><div class="progress-fill" style="width:${progress}%"></div></div>
         </div>
-        <button class="joker-button" id="jokerButton" ${state.joker ? "" : "disabled"}>✂ İki şık sil <b>${state.joker}</b></button>
+        <button class="joker-button" id="jokerButton" ${state.joker ? "" : "disabled"}>✂ İki şık sil <b>${state.joker}/2</b></button>
       </div>
       <article class="question-card">
         ${state.mode === "two" ? `<div class="player-turn">Sıra: Maceracı ${state.turn + 1} • Puan ${state.playerScores[state.turn]}</div>` : ""}
@@ -259,7 +276,7 @@ function renderQuestion() {
       </article>
       <div class="game-footer">
         <div class="game-stat">Anahtar gücü <strong>${state.coins}</strong></div>
-        ${state.mode === "two" ? `<div class="game-stat">M1 <strong>${state.playerScores[0]}</strong> — <strong>${state.playerScores[1]}</strong> M2</div>` : `<div class="game-stat">Şık silme <strong>${state.joker}</strong></div>`}
+        ${state.mode === "two" ? `<div class="game-stat">M1 <strong>${state.playerScores[0]}</strong> — <strong>${state.playerScores[1]}</strong> M2</div>` : `<div class="game-stat">Macera jokeri <strong id="jokerCount">${state.joker}/2</strong></div>`}
       </div>
     </section>
   `;
@@ -283,7 +300,9 @@ function useJoker() {
   }
   state.joker--;
   document.getElementById("jokerButton").disabled = true;
-  document.getElementById("jokerButton").innerHTML = "✂ İki şık sil <b>0</b>";
+  document.getElementById("jokerButton").innerHTML = `✂ İki şık sil <b>${state.joker}/2</b>`;
+  const jokerCount = document.getElementById("jokerCount");
+  if (jokerCount) jokerCount.textContent = `${state.joker}/2`;
 }
 
 function answerQuestion(index) {
@@ -355,7 +374,6 @@ function renderLevelComplete() {
       state.level++;
       state.question = 0;
       state.answered = false;
-      state.joker = 1;
       renderQuestion();
     }
   });
