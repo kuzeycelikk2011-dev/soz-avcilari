@@ -44,12 +44,104 @@ body::before {
   background-size: 155px 145px, 205px 195px, 235px 220px;
 }
 
+body.game-world {
+  min-height: 100vh;
+  background-color: #102b2c;
+  background-image:
+    radial-gradient(ellipse at 50% 12%, rgba(120,174,137,.32), transparent 38rem),
+    radial-gradient(ellipse at 5% 65%, rgba(27,91,72,.72), transparent 30rem),
+    radial-gradient(ellipse at 98% 56%, rgba(29,83,77,.66), transparent 32rem),
+    linear-gradient(180deg, #173b3b 0%, #173330 55%, #102729 100%);
+  background-attachment: fixed;
+  transition: background-color .6s ease;
+}
+
+body.game-world::before {
+  opacity: .78;
+  background:
+    radial-gradient(circle at 12% 24%, rgba(255,244,197,.8) 0 1px, transparent 2px),
+    radial-gradient(circle at 78% 66%, rgba(214,239,196,.72) 0 1px, transparent 2px),
+    radial-gradient(circle at 44% 88%, rgba(255,209,127,.56) 0 2px, transparent 3px),
+    radial-gradient(ellipse at 50% 20%, rgba(213,226,163,.17), transparent 42%);
+  background-size: 155px 145px, 205px 195px, 235px 220px, auto;
+  animation: ambient-drift 16s ease-in-out infinite alternate;
+}
+
+body.game-world::after {
+  content: "";
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 39vh;
+  min-height: 190px;
+  z-index: -1;
+  pointer-events: none;
+  opacity: .82;
+  background: linear-gradient(180deg, #254a3b, #102725);
+  clip-path: polygon(0 55%, 7% 45%, 14% 64%, 21% 32%, 29% 56%, 38% 27%, 47% 60%, 56% 40%, 65% 68%, 75% 34%, 83% 56%, 91% 30%, 100% 52%, 100% 100%, 0 100%);
+  transition: background .6s ease;
+}
+
+body.world-scene-0 {
+  background-image:
+    radial-gradient(ellipse at 82% 17%, rgba(196,209,124,.3), transparent 26rem),
+    radial-gradient(ellipse at 12% 66%, rgba(35,104,72,.72), transparent 34rem),
+    linear-gradient(180deg, #193e3a 0%, #285442 51%, #102b2b 100%);
+}
+body.world-scene-0::after { background: linear-gradient(180deg, #315c43, #102725); }
+
+body.world-scene-1 {
+  background-image:
+    radial-gradient(ellipse at 78% 18%, rgba(136,194,163,.24), transparent 28rem),
+    radial-gradient(ellipse at 50% 88%, rgba(36,88,58,.65), transparent 34rem),
+    linear-gradient(180deg, #182f2b 0%, #29473a 48%, #122a26 100%);
+}
+body.world-scene-1::after { background: linear-gradient(180deg, #304a38, #111f1c); clip-path: polygon(0 25%, 7% 100%, 14% 35%, 23% 100%, 34% 20%, 45% 100%, 58% 28%, 69% 100%, 81% 22%, 91% 100%, 100% 36%, 100% 100%, 0 100%); }
+
+body.world-scene-2 {
+  background-image:
+    radial-gradient(ellipse at 52% 25%, rgba(110,178,199,.18), transparent 34rem),
+    radial-gradient(ellipse at 12% 85%, rgba(28,66,85,.72), transparent 28rem),
+    linear-gradient(180deg, #142d3e 0%, #244655 54%, #142d37 100%);
+}
+body.world-scene-2::after { background: linear-gradient(180deg, #294a58, #122633); clip-path: polygon(0 62%, 9% 55%, 19% 67%, 29% 44%, 39% 58%, 49% 35%, 59% 61%, 68% 46%, 78% 68%, 88% 40%, 100% 59%, 100% 100%, 0 100%); }
+
+body.world-scene-3 {
+  background-image:
+    radial-gradient(ellipse at 70% 20%, rgba(210,172,137,.21), transparent 29rem),
+    radial-gradient(ellipse at 10% 70%, rgba(93,56,71,.64), transparent 30rem),
+    linear-gradient(180deg, #352c3d 0%, #51404b 52%, #252b35 100%);
+}
+body.world-scene-3::after { background: linear-gradient(180deg, #483747, #202535); clip-path: polygon(0 60%, 10% 44%, 20% 60%, 32% 28%, 44% 61%, 56% 39%, 68% 64%, 81% 24%, 91% 55%, 100% 42%, 100% 100%, 0 100%); }
+
+body.world-scene-4 {
+  background-image:
+    radial-gradient(ellipse at 78% 17%, rgba(255,212,129,.36), transparent 25rem),
+    radial-gradient(ellipse at 12% 80%, rgba(114,72,37,.7), transparent 31rem),
+    linear-gradient(180deg, #5a452f 0%, #795839 52%, #332c25 100%);
+}
+body.world-scene-4::after { background: linear-gradient(180deg, #765537, #302820); clip-path: polygon(0 72%, 12% 72%, 12% 39%, 27% 39%, 27% 58%, 39% 58%, 39% 25%, 58% 25%, 58% 58%, 73% 58%, 73% 34%, 90% 34%, 90% 72%, 100% 72%, 100% 100%, 0 100%); }
+
+.game-world .section-title h2 { color: #fff2ce; text-shadow: 0 3px 18px rgba(0,0,0,.26); }
+.game-world .back-button { color: #e6e5d6; }
+.game-world .progress-label,
+.game-world .game-stat { color: rgba(245,244,226,.82); }
+.game-world .progress-label strong,
+.game-world .game-stat strong { color: #ffe2a1; }
+.game-world .level-badge { box-shadow: 0 0 0 5px rgba(255,226,161,.12), 5px 5px 0 rgba(32,45,38,.44); }
+
 button { font: inherit; }
 button:focus-visible { outline: 3px solid rgba(219,168,77,.65); outline-offset: 3px; }
 
 @keyframes page-in {
   from { opacity: 0; transform: translateY(14px); }
   to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes ambient-drift {
+  from { background-position: 0 0, 0 0, 0 0, 50% 20%; }
+  to { background-position: 26px -18px, -20px 24px, 14px -22px, 52% 23%; }
 }
 
 @keyframes map-arrive {

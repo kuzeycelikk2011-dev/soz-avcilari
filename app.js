@@ -231,6 +231,7 @@ document.getElementById("soundButton").addEventListener("click", () => {
 
 function renderHome() {
   closeModal();
+  document.body.classList.remove("game-world", "world-scene-0", "world-scene-1", "world-scene-2", "world-scene-3", "world-scene-4");
   saveState();
   const opened = state.treasure.filter(Boolean).length;
 
@@ -308,6 +309,8 @@ function startGame(mode) {
 }
 
 function renderQuestion() {
+  document.body.classList.remove("world-scene-0", "world-scene-1", "world-scene-2", "world-scene-3", "world-scene-4");
+  document.body.classList.add("game-world", `world-scene-${state.level}`);
   const question = state.roundQuestions[state.level][state.question];
   const playerName = state.mode === "two" ? `Maceracı ${state.turn + 1}` : "Tek Maceracı";
   const progress = ((state.question + 1) / 4) * 100;
@@ -416,6 +419,7 @@ function nextQuestion() {
 }
 
 function renderLevelComplete() {
+  document.body.classList.add("game-world", `world-scene-${state.level}`);
   const isLast = state.level === 4;
   app.innerHTML = `
     <section class="game-layout">
@@ -457,6 +461,7 @@ function renderLevelComplete() {
 }
 
 function renderCards() {
+  document.body.classList.remove("game-world", "world-scene-0", "world-scene-1", "world-scene-2", "world-scene-3", "world-scene-4");
   app.innerHTML = `
     <section>
       <div class="section-title">
