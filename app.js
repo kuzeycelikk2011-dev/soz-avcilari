@@ -113,7 +113,7 @@ const cardQuestions = [
 ];
 
 let state = {
-  coins: Number(localStorage.getItem("sozCoins") || 120),
+  coins: 0,
   level: 0,
   question: 0,
   score: 0,
