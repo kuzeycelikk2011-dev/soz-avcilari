@@ -146,6 +146,25 @@ function closeModal() {
   modalBackdrop.hidden = true;
 }
 
+function celebrate(originElement) {
+  if (!originElement) return;
+  const rect = originElement.getBoundingClientRect();
+  const colors = ["#dba84d", "#4c9575", "#be7048", "#6b5d95", "#f2cf7b"];
+  for (let i = 0; i < 16; i++) {
+    const particle = document.createElement("div");
+    particle.className = "celebration-particle";
+    particle.style.left = `${rect.left + rect.width / 2}px`;
+    particle.style.top = `${rect.top + rect.height / 2}px`;
+    particle.style.background = colors[i % colors.length];
+    particle.style.setProperty("--dx", `${(Math.random() - .5) * 170}px`);
+    particle.style.setProperty("--dy", `${-35 - Math.random() * 130}px`);
+    particle.style.setProperty("--spin", `${Math.round((Math.random() - .5) * 540)}deg`);
+    particle.style.animationDelay = `${(i % 4) * 25}ms`;
+    document.body.appendChild(particle);
+    setTimeout(() => particle.remove(), 1100);
+  }
+}
+
 document.getElementById("modalClose").addEventListener("click", closeModal);
 modalBackdrop.addEventListener("click", (e) => {
   if (e.target === modalBackdrop) closeModal();
@@ -316,6 +335,7 @@ function answerQuestion(index) {
     state.score += 20;
     state.coins += 20;
     if (state.mode === "two") state.playerScores[state.turn] += 20;
+    celebrate(buttons[question.c]);
   } else {
     buttons[index].classList.add("wrong");
   }
@@ -363,6 +383,7 @@ function renderLevelComplete() {
   document.getElementById("completeHome").addEventListener("click", renderHome);
   document.getElementById("openTreasure").addEventListener("click", () => {
     if (state.coins < 100) return;
+    celebrate(document.querySelector(".big-chest"));
     state.coins -= 100;
     state.treasure[state.level] = true;
     saveState();
@@ -437,6 +458,7 @@ function openCardQuestion(cardIndex) {
         state.coins += 10;
         state.cardProgress[cardIndex] = Math.min((state.cardProgress[cardIndex] || 0) + 1, 2);
         saveState();
+        celebrate(buttons[question.c]);
       }
       const continueButton = document.getElementById("cardContinue");
       continueButton.style.display = "block";
