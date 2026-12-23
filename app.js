@@ -166,7 +166,7 @@ function renderHome() {
     <section class="hero treasure-home">
       <div class="hero-copy-wrap">
         <div class="eyebrow">Kayıp sözler haritası</div>
-        <h1>Hazinenin İzini <em>Söyle</em></h1>
+        <h1>Söz <em>Avcıları</em></h1>
         <p class="hero-copy">Eski haritayı izle, 15 söz sanatını keşfet ve her bölümü tamamlayarak özel hazine sandıklarını aç.</p>
         <div class="progress-summary"><span><b>${opened}</b> / 5 sandık açıldı</span><div class="map-progress"><i style="width:${opened * 20}%"></i></div></div>
         <div class="mode-grid">
